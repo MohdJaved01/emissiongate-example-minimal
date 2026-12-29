@@ -25,3 +25,4 @@ One directory of OpenTofu code, and two workflow files. This is what the [quicks
 Before version 1.0, do not make the check a required one on real infrastructure. [Documentation](https://mohdjaved01.github.io/emissiongate/) · [Other examples](https://github.com/MohdJaved01/emissiongate/blob/main/docs/EXAMPLES.md)
 
 This repository is made from [`examples/repositories/minimal`](https://github.com/MohdJaved01/emissiongate/tree/main/examples/repositories/minimal). Please report problems there. Apache-2.0.
+
