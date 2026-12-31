@@ -22,9 +22,9 @@ resource "aws_launch_template" "web" {
 resource "aws_autoscaling_group" "web" {
   name               = "web"
   availability_zones = ["eu-west-1a", "eu-west-1b"]
-  min_size           = 2
-  max_size           = 2
-  desired_capacity   = 2
+  min_size           = 6
+  max_size           = 6
+  desired_capacity   = 6
 
   launch_template {
     id      = aws_launch_template.web.id
